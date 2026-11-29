@@ -4622,6 +4622,53 @@
         "story_zernio_id": "6b0abf98db81170f11f60494",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-11-29T11:45:40.937Z",
+      "slot": "nachmittag",
+      "format": "schritte",
+      "hook_stil": "provokation",
+      "hashtag_gruppe": "nische_de",
+      "suchbegriff": "Bilder für Website verkleinern",
+      "hashtags": [
+        "#kleinunternehmen",
+        "#website",
+        "#marketingtipps"
+      ],
+      "hook": "Wie viel wiegt dein Foto eigentlich",
+      "hook_formel": "Direkte Frage",
+      "cover_gross": "NÖTIG",
+      "ig_pruefung": {
+        "hook_score": 64.2,
+        "hook_urteil": "OK",
+        "hook_formel": null,
+        "warnungen": [
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": "Website-Fotos schneller machen",
+      "repos": [],
+      "hero": "0a27.jpg",
+      "folien": 7,
+      "musik": {
+        "id": "7076440953078155266",
+        "name": "Late Spring – BCD Studio",
+        "rang": 37,
+        "genres": [
+          "CHILL_BEATS",
+          "HIP_HOP/RAP"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b0c10d6153c017bea570874",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-11-30T15:45",
+      "instagram": {
+        "zernio_id": "6b0c10dde245d3deedcc0551",
+        "story_zernio_id": "6b0c10e0e245d3deedcc0562",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -4709,7 +4756,8 @@
     "0a23.jpg",
     "0a24.jpg",
     "0a25.jpg",
-    "0a26.jpg"
+    "0a26.jpg",
+    "0a27.jpg"
   ],
   "follower": [
     {
