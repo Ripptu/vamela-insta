@@ -4792,6 +4792,55 @@
         "story_zernio_id": "6b0d7916c8e519067eb0126f",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-11-30T13:24:43.000Z",
+      "slot": "morgen",
+      "format": "tools",
+      "hook_stil": "frage",
+      "hashtag_gruppe": "nische_de",
+      "suchbegriff": "kostenlose Büro-Tools",
+      "hashtags": [
+        "#selbstständigkeit",
+        "#gratistools",
+        "#kostenlos"
+      ],
+      "hook": "Keine Signatur in der Mail? Das hier ist für dich.",
+      "hook_formel": "Der Zuruf",
+      "cover_gross": "LEER",
+      "ig_pruefung": {
+        "hook_score": 82,
+        "hook_urteil": "STARK",
+        "hook_formel": "Der Zuruf",
+        "warnungen": [
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI",
+          "SUCHBEGRIFFE: „kostenlose Büro-Tools“: 2 von 3 Wörtern genau, andere Endung: kostenlosen, erste Zeile 0 %"
+        ]
+      },
+      "thema": null,
+      "repos": [
+        "XinaTian/MROffice"
+      ],
+      "hero": "a06.jpg",
+      "folien": 5,
+      "musik": {
+        "id": "7663356022712551462",
+        "name": "Velvet Afterglow – Jackson Reed",
+        "rang": 51,
+        "genres": [
+          "R&B/SOUL"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b0d79969dfa367198420504",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-02T07:30",
+      "instagram": {
+        "zernio_id": "6b0d799ea966152efa79a55a",
+        "story_zernio_id": "6b0d79a1a966152efa79a574",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -4882,7 +4931,8 @@
     "0a26.jpg",
     "0a27.jpg",
     "0a28.jpg",
-    "a05.jpg"
+    "a05.jpg",
+    "a06.jpg"
   ],
   "follower": [
     {
