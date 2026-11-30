@@ -4745,6 +4745,53 @@
         "story_zernio_id": "6b0c1221d5e4ad40d6ee1e9d",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-11-30T13:21:24.054Z",
+      "slot": "nachmittag",
+      "format": "schritte",
+      "hook_stil": "mythos",
+      "hashtag_gruppe": "lernen",
+      "suchbegriff": "Google Bewertungen sammeln",
+      "hashtags": [
+        "#tipps",
+        "#googlebewertungen",
+        "#lokalesmarketing"
+      ],
+      "hook": "Eine eigene App brauchst du für den QR-Code nicht",
+      "hook_formel": "Die Entwarnung",
+      "cover_gross": "AUS",
+      "ig_pruefung": {
+        "hook_score": 83.8,
+        "hook_urteil": "STARK",
+        "hook_formel": null,
+        "warnungen": [
+          "AUFFORDERUNG: keine: Schlussfrage, Folgen-Satz und höchstens eine Handlung (Speichern, Teilen, Kommentieren oder „Link in der Bio“)",
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": "Google-Bewertungen per QR-Code sammeln",
+      "repos": [],
+      "hero": "a05.jpg",
+      "folien": 7,
+      "musik": {
+        "id": "7361118354399086593",
+        "name": "Prisoner – DIDKER",
+        "rang": 4,
+        "genres": [
+          "HIP_HOP/RAP"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b0d7909c8e519067eb01204",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-01T15:45",
+      "instagram": {
+        "zernio_id": "6b0d7913661887a8f0254431",
+        "story_zernio_id": "6b0d7916c8e519067eb0126f",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -4834,7 +4881,8 @@
     "0a25.jpg",
     "0a26.jpg",
     "0a27.jpg",
-    "0a28.jpg"
+    "0a28.jpg",
+    "a05.jpg"
   ],
   "follower": [
     {
