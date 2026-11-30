@@ -4841,6 +4841,52 @@
         "story_zernio_id": "6b0d79a1a966152efa79a574",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-11-30T13:27:00.591Z",
+      "slot": "mittag",
+      "format": "fehler",
+      "hook_stil": "provokation",
+      "hashtag_gruppe": "nische_en",
+      "suchbegriff": "lokale Sichtbarkeit Fehler",
+      "hashtags": [
+        "#smallbusiness",
+        "#websitefehler",
+        "#kundengewinnung"
+      ],
+      "hook": "5 Fehler, die deine lokale Sichtbarkeit kaputt machen",
+      "hook_formel": null,
+      "cover_gross": "FEHLER",
+      "ig_pruefung": {
+        "hook_score": 91,
+        "hook_urteil": "STARK",
+        "hook_formel": "Liste mit Favorit",
+        "warnungen": [
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": "5 Fehler bei der lokalen Sichtbarkeit",
+      "repos": [],
+      "hero": "a07.jpg",
+      "folien": 7,
+      "musik": {
+        "id": "7622564116947109904",
+        "name": "Hidden Truth Revealed – Adauto Assis",
+        "rang": 18,
+        "genres": [
+          "ELECTRONIC"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b0d7a837fa8b7d5661e8d8e",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-02T12:15",
+      "instagram": {
+        "zernio_id": "6b0d7a8e57f1e8c207642482",
+        "story_zernio_id": "6b0d7a93ac21f919f19cd2ac",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -4932,7 +4978,8 @@
     "0a27.jpg",
     "0a28.jpg",
     "a05.jpg",
-    "a06.jpg"
+    "a06.jpg",
+    "a07.jpg"
   ],
   "follower": [
     {
