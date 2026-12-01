@@ -5031,6 +5031,52 @@
         "story_zernio_id": "6b0f34696d858e8ebff5c8e0",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-12-01T20:56:12.036Z",
+      "slot": "mittag",
+      "format": "fehler",
+      "hook_stil": "kontrast",
+      "hashtag_gruppe": "nische_de",
+      "suchbegriff": "Website Fehler",
+      "hashtags": [
+        "#kleinunternehmen",
+        "#websitefehler",
+        "#webdesign"
+      ],
+      "hook": "Nähe zählt, aber nicht wenn die Nummer nur Text ist",
+      "hook_formel": "Der Dreh",
+      "cover_gross": "ABTIPPEN",
+      "ig_pruefung": {
+        "hook_score": 60.8,
+        "hook_urteil": "OK",
+        "hook_formel": "Der Dreh",
+        "warnungen": [
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": "5 Website-Fehler bei kleinen Betrieben",
+      "repos": [],
+      "hero": "b02.jpg",
+      "folien": 7,
+      "musik": {
+        "id": "6618871733141113604",
+        "name": "Sunrise – BCD Studio",
+        "rang": 45,
+        "genres": [
+          "ELECTRONIC"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b0f34fb3893a81b3ac1ef99",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-03T12:15",
+      "instagram": {
+        "zernio_id": "6b0f3504bdcf0e45b3f1285d",
+        "story_zernio_id": "6b0f3507c8e9fc6d46d980dd",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -5125,7 +5171,8 @@
     "a06.jpg",
     "a07.jpg",
     "a08.jpg",
-    "b01.jpg"
+    "b01.jpg",
+    "b02.jpg"
   ],
   "follower": [
     {
