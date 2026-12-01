@@ -5077,6 +5077,52 @@
         "story_zernio_id": "6b0f3507c8e9fc6d46d980dd",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-12-01T20:58:50.208Z",
+      "slot": "nachmittag",
+      "format": "schritte",
+      "hook_stil": "mythos",
+      "hashtag_gruppe": "nische_en",
+      "suchbegriff": "QR Code Speisekarte",
+      "hashtags": [
+        "#smallbusiness",
+        "#website",
+        "#marketingtipps"
+      ],
+      "hook": "Die Karte steht doch schon auf Instagram, oder?",
+      "hook_formel": "Der Einwand",
+      "cover_gross": "WENIG",
+      "ig_pruefung": {
+        "hook_score": 62,
+        "hook_urteil": "OK",
+        "hook_formel": null,
+        "warnungen": [
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": "QR-Code für die Speisekarte",
+      "repos": [],
+      "hero": "b03.jpg",
+      "folien": 7,
+      "musik": {
+        "id": "7390838440039286800",
+        "name": "Reb!rth – Earl Major",
+        "rang": 27,
+        "genres": [
+          "HIP_HOP/RAP"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b0f35bfc8e9fc6d46d9822f",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-03T15:45",
+      "instagram": {
+        "zernio_id": "6b0f35c8b9ddcdd4b2a7ff5b",
+        "story_zernio_id": "6b0f35cb7cef2a6dcffdd248",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -5172,7 +5218,8 @@
     "a07.jpg",
     "a08.jpg",
     "b01.jpg",
-    "b02.jpg"
+    "b02.jpg",
+    "b03.jpg"
   ],
   "follower": [
     {
