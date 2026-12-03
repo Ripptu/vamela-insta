@@ -5236,6 +5236,53 @@
         "story_zernio_id": "6b10cee4e0d6ee2bb871f6e3",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-12-03T02:07:34.339Z",
+      "slot": "nachmittag",
+      "format": "schritte",
+      "hook_stil": "frage",
+      "hashtag_gruppe": "lernen",
+      "suchbegriff": "digitale Visitenkarte",
+      "hashtags": [
+        "#tippsundtricks",
+        "#lokalesmarketing",
+        "#marketingtipps"
+      ],
+      "hook": "Warum scannt mein QR-Code nicht? Weil der Test fehlte.",
+      "hook_formel": "Die Frage im Wortlaut",
+      "cover_gross": "AUS",
+      "ig_pruefung": {
+        "hook_score": 74.6,
+        "hook_urteil": "STARK",
+        "hook_formel": "Die Frage im Wortlaut",
+        "warnungen": [
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": "Digitale Visitenkarte per QR-Code",
+      "repos": [],
+      "hero": "b06.jpg",
+      "folien": 7,
+      "musik": {
+        "id": "7574993257232467985",
+        "name": "Čečina v krku – SharQ Project People",
+        "rang": 41,
+        "genres": [
+          "HIP_HOP/RAP",
+          "TRAP_RAP"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b10cf540574d54c1a8f8a13",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-04T15:45",
+      "instagram": {
+        "zernio_id": "6b10cf5c58fbf215c5b8b0e8",
+        "story_zernio_id": "6b10cf5e04c9524650627208",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -5334,7 +5381,8 @@
     "b02.jpg",
     "b03.jpg",
     "b04.jpg",
-    "b05.jpg"
+    "b05.jpg",
+    "b06.jpg"
   ],
   "follower": [
     {
