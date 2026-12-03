@@ -5190,6 +5190,52 @@
         "story_zernio_id": "6b10ce2a67c922defb93cc7a",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-12-03T02:04:30.487Z",
+      "slot": "mittag",
+      "format": "fehler",
+      "hook_stil": "provokation",
+      "hashtag_gruppe": "nische_en",
+      "suchbegriff": "Fotos für Social Media",
+      "hashtags": [
+        "#smallbusiness",
+        "#marketingtipps",
+        "#kundengewinnung"
+      ],
+      "hook": "Hör auf, dein Produktfoto vor dem Kabelsalat zu machen",
+      "hook_formel": "Hör auf damit",
+      "cover_gross": "PRODUKT",
+      "ig_pruefung": {
+        "hook_score": 79.6,
+        "hook_urteil": "STARK",
+        "hook_formel": "Hör auf damit",
+        "warnungen": [
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": "5 Foto-Fehler bei Social Media",
+      "repos": [],
+      "hero": "b05.jpg",
+      "folien": 7,
+      "musik": {
+        "id": "7605182679865149457",
+        "name": "Warm Night, Cold Bass – Velvet Smoke",
+        "rang": 20,
+        "genres": [
+          "ELECTRONIC"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b10ced9e0d6ee2bb871f691",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-04T12:15",
+      "instagram": {
+        "zernio_id": "6b10cee2e0d6ee2bb871f6cc",
+        "story_zernio_id": "6b10cee4e0d6ee2bb871f6e3",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -5287,7 +5333,8 @@
     "b01.jpg",
     "b02.jpg",
     "b03.jpg",
-    "b04.jpg"
+    "b04.jpg",
+    "b05.jpg"
   ],
   "follower": [
     {
