@@ -5143,6 +5143,53 @@
         "story_zernio_id": "6b0f35cb7cef2a6dcffdd248",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-12-03T01:58:08.468Z",
+      "slot": "morgen",
+      "format": "tools",
+      "hook_stil": "liste",
+      "hashtag_gruppe": "nische_de",
+      "suchbegriff": "kostenlose Tools für Selbstständige",
+      "hashtags": [
+        "#selbstständig",
+        "#gratistools",
+        "#kostenlos"
+      ],
+      "hook": "Nimm dir drei Helfer für Fotos und Code mit",
+      "hook_formel": "Zum Mitnehmen",
+      "cover_gross": "PHOTOSHOP",
+      "ig_pruefung": {
+        "hook_score": 58.4,
+        "hook_urteil": "OK",
+        "hook_formel": "Zum Mitnehmen",
+        "warnungen": [
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": null,
+      "repos": [],
+      "hero": "b04.jpg",
+      "folien": 5,
+      "musik": {
+        "id": "7080646813753083905",
+        "name": "Time Back – Sinny & 7vvch",
+        "rang": 3,
+        "genres": [
+          "ELECTRONIC",
+          "HIP_HOP/RAP"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b10ce2261a44b6e33897f78",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-04T07:30",
+      "instagram": {
+        "zernio_id": "6b10ce2861a44b6e33897f92",
+        "story_zernio_id": "6b10ce2a67c922defb93cc7a",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -5239,7 +5286,8 @@
     "a08.jpg",
     "b01.jpg",
     "b02.jpg",
-    "b03.jpg"
+    "b03.jpg",
+    "b04.jpg"
   ],
   "follower": [
     {
