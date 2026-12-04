@@ -5411,6 +5411,53 @@
         "story_zernio_id": "6b123e0b905617ec88343577",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-12-04T04:14:05.027Z",
+      "slot": "nachmittag",
+      "format": "fehler",
+      "hook_stil": "frage",
+      "hashtag_gruppe": "lernen",
+      "suchbegriff": "Google Unternehmensprofil Fehler",
+      "hashtags": [
+        "#tipps",
+        "#onlinemarketing",
+        "#kundengewinnung"
+      ],
+      "hook": "Diese Fehler kosten dich Kunden bei Google",
+      "hook_formel": null,
+      "cover_gross": "FEHLER",
+      "ig_pruefung": {
+        "hook_score": 80.8,
+        "hook_urteil": "STARK",
+        "hook_formel": "Was es dich kostet",
+        "warnungen": [
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": "5 Fehler im Google-Unternehmensprofil",
+      "repos": [],
+      "hero": "h01.jpg",
+      "folien": 7,
+      "musik": {
+        "id": "6488563407314324237",
+        "name": "Let's go – BCD Studio Cg",
+        "rang": 8,
+        "genres": [
+          "ELECTRONIC",
+          "EDM"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b123f34c46dbb1eeb10236e",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-05T15:45",
+      "instagram": {
+        "zernio_id": "6b123f3e8d05388ea3254108",
+        "story_zernio_id": "6b123f41c46dbb1eeb1023ac",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -5512,7 +5559,8 @@
     "b05.jpg",
     "b06.jpg",
     "b07.jpg",
-    "b08.jpg"
+    "b08.jpg",
+    "h01.jpg"
   ],
   "follower": [
     {
