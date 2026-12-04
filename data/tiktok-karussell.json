@@ -5365,6 +5365,52 @@
         "story_zernio_id": "6b123cffcea4fbd0e51c66f1",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-12-04T04:09:39.434Z",
+      "slot": "mittag",
+      "format": "schritte",
+      "hook_stil": "kontrast",
+      "hashtag_gruppe": "lernen",
+      "suchbegriff": "Markenfarbe finden",
+      "hashtags": [
+        "#tippsundtricks",
+        "#website",
+        "#marketingtipps"
+      ],
+      "hook": "Deine Marke hat eine Farbe, nur weißt du sie nicht",
+      "hook_formel": "Der Dreh",
+      "cover_gross": "WELCHE",
+      "ig_pruefung": {
+        "hook_score": 75.4,
+        "hook_urteil": "STARK",
+        "hook_formel": "Nicht deine Schuld",
+        "warnungen": [
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": "In 5 Schritten zur eigenen Markenfarbe",
+      "repos": [],
+      "hero": "b08.jpg",
+      "folien": 7,
+      "musik": {
+        "id": "7605708117380892688",
+        "name": "JUJUTSU KAIZEN MASSACRE GAME-R (MASTER) – RaijinLofi",
+        "rang": 18,
+        "genres": [
+          "HIP_HOP/RAP"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b123dfd2696b1c1574f8c5d",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-05T12:15",
+      "instagram": {
+        "zernio_id": "6b123e082696b1c1574f8c75",
+        "story_zernio_id": "6b123e0b905617ec88343577",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -5465,7 +5511,8 @@
     "b04.jpg",
     "b05.jpg",
     "b06.jpg",
-    "b07.jpg"
+    "b07.jpg",
+    "b08.jpg"
   ],
   "follower": [
     {
