@@ -5586,6 +5586,52 @@
         "story_zernio_id": "6b13fad4e1895fc698362b58",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-12-05T11:51:51.476Z",
+      "slot": "nachmittag",
+      "format": "schritte",
+      "hook_stil": "provokation",
+      "hashtag_gruppe": "nische_en",
+      "suchbegriff": "WLAN QR Code",
+      "hashtags": [
+        "#smallbusiness",
+        "#lokalesmarketing",
+        "#marketingtipps"
+      ],
+      "hook": "Das sagt dir keiner: ein eigener QR-Code kostet nichts",
+      "hook_formel": "Das sagt dir keiner",
+      "cover_gross": "NICHTS",
+      "ig_pruefung": {
+        "hook_score": 83.2,
+        "hook_urteil": "STARK",
+        "hook_formel": "Das sagt dir keiner",
+        "warnungen": [
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": "WLAN-QR-Code für Gäste",
+      "repos": [],
+      "hero": "h04.jpg",
+      "folien": 7,
+      "musik": {
+        "id": "7413011603664259088",
+        "name": "Double Apple – David Cutter Music",
+        "rang": 39,
+        "genres": [
+          "HIP_HOP/RAP"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b13fb6a1785704f2b1bd178",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-06T15:45",
+      "instagram": {
+        "zernio_id": "6b13fb731785704f2b1bd1bb",
+        "story_zernio_id": "6b13fb76e64c72b025063009",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -5690,7 +5736,8 @@
     "b08.jpg",
     "h01.jpg",
     "h02.jpg",
-    "h03.jpg"
+    "h03.jpg",
+    "h04.jpg"
   ],
   "follower": [
     {
