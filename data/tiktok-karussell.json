@@ -5632,6 +5632,53 @@
         "story_zernio_id": "6b13fb76e64c72b025063009",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-12-05T11:54:33.467Z",
+      "slot": "morgen",
+      "format": "fehler",
+      "hook_stil": "kontrast",
+      "hashtag_gruppe": "nische_de",
+      "suchbegriff": "Fehler kleine Betriebe",
+      "hashtags": [
+        "#unternehmertipps",
+        "#marketingtipps",
+        "#kundengewinnung"
+      ],
+      "hook": "Starke Farben wirken, aber nur mit dem richtigen Kontrast.",
+      "hook_formel": "Der Dreh",
+      "cover_gross": "KONTRAST",
+      "ig_pruefung": {
+        "hook_score": 57.8,
+        "hook_urteil": "OK",
+        "hook_formel": "Der Dreh",
+        "warnungen": [
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": "5 Fehler, die kleine Betriebe im Alltag machen",
+      "repos": [],
+      "hero": "h05.jpg",
+      "folien": 7,
+      "musik": {
+        "id": "7620563333927667729",
+        "name": "AKON'S BEAUTIFUL DAY – Akon",
+        "rang": 45,
+        "genres": [
+          "HIP_HOP/RAP",
+          "TRAP_RAP"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b13fcf540d2040e4c189da0",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-07T07:30",
+      "instagram": {
+        "zernio_id": "6b13fd007c5e89fdeba54c3a",
+        "story_zernio_id": "6b13fd0391b450efe840a385",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -5737,7 +5784,8 @@
     "h01.jpg",
     "h02.jpg",
     "h03.jpg",
-    "h04.jpg"
+    "h04.jpg",
+    "h05.jpg"
   ],
   "follower": [
     {
