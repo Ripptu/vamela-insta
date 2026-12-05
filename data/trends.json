@@ -1,11 +1,11 @@
 {
  "hinweis": "Von automatik/trends.mjs (wöchentlich). Repos sind live geprüft (Lizenz, Pflege, Sterne mit Stand); vor dem Schreiben und vor dem Veröffentlichen prüft der Code erneut. Themen sind nur Bildmotiv-Ideen, nie Fakten im Beitragstext.",
- "stand": "2026-11-28",
- "erzeugt": "2026-11-28T12:58:34.608Z",
+ "stand": "2026-12-05",
+ "erzeugt": "2026-12-05T13:19:29.816Z",
  "quellen": [
-  "GitHub-Suche „created:>2026-11-21 stars:>50“",
-  "GitHub-Suche „created:>2026-10-29 stars:>200“",
-  "GitHub-Suche „created:>2026-08-30 stars:>1000“",
+  "GitHub-Suche „created:>2026-11-28 stars:>50“",
+  "GitHub-Suche „created:>2026-11-05 stars:>200“",
+  "GitHub-Suche „created:>2026-09-06 stars:>1000“",
   "Hacker News (hn.algolia.com), letzte 7 Tage, mehr als 200 Punkte"
  ],
  "repos": [
@@ -14,14 +14,142 @@
    "url": "https://github.com/KnifeLemon/Filee",
    "beschreibung": "Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.",
    "lizenz": "MIT",
-   "sterne": 32137,
-   "sterne_text": "rund 32.000 (Stand 28.11.2026)",
-   "letzter_push": "2026-11-27T21:05:35Z",
+   "sterne": 34045,
+   "sterne_text": "rund 34.000 (Stand 05.12.2026)",
+   "letzter_push": "2026-12-05T11:16:53Z",
    "kosten": [],
-   "warum": "Wandelt 263 Dateiformate offline per Drag-and-Drop um, spart kleinen Betrieben Zeit und Kosten für teure Konverter-Software.",
+   "warum": "Wandelt Rechnungen, Fotos und Dokumente offline in über 260 Formate um, ganz ohne Upload oder teures Office-Abo.",
    "zielgruppe": "betriebe",
-   "quelle": "GitHub-Suche „created:>2026-08-30 stars:>1000“",
-   "gefunden_am": "2026-11-28"
+   "quelle": "GitHub-Suche „created:>2026-09-06 stars:>1000“",
+   "gefunden_am": "2026-12-05"
+  },
+  {
+   "slug": "storytold/pdfcraft",
+   "url": "https://github.com/storytold/pdfcraft",
+   "beschreibung": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+   "lizenz": "Apache-2.0",
+   "sterne": 22555,
+   "sterne_text": "rund 23.000 (Stand 05.12.2026)",
+   "letzter_push": "2026-12-05T11:12:44Z",
+   "kosten": [],
+   "warum": "Öffnet, bearbeitet und exportiert PDFs direkt am Rechner, praktisch für Angebote, Rechnungen und Verträge.",
+   "zielgruppe": "betriebe",
+   "quelle": "GitHub-Suche „created:>2026-09-06 stars:>1000“",
+   "gefunden_am": "2026-12-05"
+  },
+  {
+   "slug": "robbietilton/Compositor",
+   "url": "https://github.com/robbietilton/Compositor",
+   "beschreibung": "The Photoshop alternative for Mac",
+   "lizenz": "MIT",
+   "sterne": 19041,
+   "sterne_text": "rund 19.000 (Stand 05.12.2026)",
+   "letzter_push": "2026-12-05T06:30:14Z",
+   "kosten": [],
+   "warum": "Bietet eine kostenlose Photoshop-Alternative für den Mac, mit der Designer Bilder und Grafiken selbst bearbeiten.",
+   "zielgruppe": "designer",
+   "quelle": "GitHub-Suche „created:>2026-09-06 stars:>1000“",
+   "gefunden_am": "2026-12-05"
+  },
+  {
+   "slug": "storytold/photocraft",
+   "url": "https://github.com/storytold/photocraft",
+   "beschreibung": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+   "lizenz": "Apache-2.0",
+   "sterne": 83085,
+   "sterne_text": "rund 83.000 (Stand 05.12.2026)",
+   "letzter_push": "2026-12-05T13:06:53Z",
+   "kosten": [],
+   "warum": "Ein kostenloser Bildeditor, mit dem Betriebe und Designer Fotos ohne Abo selbst zuschneiden und verbessern.",
+   "zielgruppe": "designer",
+   "quelle": "GitHub-Suche „created:>2026-09-06 stars:>1000“",
+   "gefunden_am": "2026-12-05"
+  },
+  {
+   "slug": "storytold/filmcraft",
+   "url": "https://github.com/storytold/filmcraft",
+   "beschreibung": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
+   "lizenz": "Apache-2.0",
+   "sterne": 19501,
+   "sterne_text": "rund 20.000 (Stand 05.12.2026)",
+   "letzter_push": "2026-12-05T11:09:18Z",
+   "kosten": [],
+   "warum": "Ein freier Videoschnitt-Editor, mit dem kleine Betriebe eigene Social-Media-Clips ohne teure Software schneiden.",
+   "zielgruppe": "selbststaendige",
+   "quelle": "GitHub-Suche „created:>2026-09-06 stars:>1000“",
+   "gefunden_am": "2026-12-05"
+  },
+  {
+   "slug": "storytold/vectorcraft",
+   "url": "https://github.com/storytold/vectorcraft",
+   "beschreibung": "VectorCraft: An open-source vector art tool written from scratch in pure Rust",
+   "lizenz": "Apache-2.0",
+   "sterne": 12336,
+   "sterne_text": "rund 12.000 (Stand 05.12.2026)",
+   "letzter_push": "2026-12-05T13:15:32Z",
+   "kosten": [],
+   "warum": "Ein kostenloses Vektorprogramm, mit dem Designer Logos und Illustrationen selbst gestalten.",
+   "zielgruppe": "designer",
+   "quelle": "GitHub-Suche „created:>2026-09-06 stars:>1000“",
+   "gefunden_am": "2026-12-05"
+  },
+  {
+   "slug": "storytold/wordcraft",
+   "url": "https://github.com/storytold/wordcraft",
+   "beschreibung": "WordCraft: an open-source, clean-room word processor in pure Rust",
+   "lizenz": "Apache-2.0",
+   "sterne": 18986,
+   "sterne_text": "rund 19.000 (Stand 05.12.2026)",
+   "letzter_push": "2026-12-05T13:11:35Z",
+   "kosten": [],
+   "warum": "Ein schlanker, freier Textverarbeiter für Angebote und Briefe, ganz ohne Office-Abo.",
+   "zielgruppe": "betriebe",
+   "quelle": "GitHub-Suche „created:>2026-09-06 stars:>1000“",
+   "gefunden_am": "2026-12-05"
+  },
+  {
+   "slug": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "beschreibung": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "lizenz": "MIT",
+   "sterne": 51511,
+   "sterne_text": "rund 52.000 (Stand 05.12.2026)",
+   "letzter_push": "2026-12-05T08:58:17Z",
+   "kosten": [],
+   "warum": "Lässt KI-Modelle mit einem Klick lokal auf dem eigenen Rechner laufen, ganz ohne Cloud-Abo.",
+   "zielgruppe": "webleute",
+   "quelle": "GitHub-Suche „created:>2026-09-06 stars:>1000“",
+   "gefunden_am": "2026-12-05"
+  },
+  {
+   "slug": "krisgfx9/Wireless-Device-Battery-Monitor",
+   "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+   "beschreibung": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+   "lizenz": "GPL-3.0",
+   "sterne": 6287,
+   "sterne_text": "rund 6.300 (Stand 05.12.2026)",
+   "letzter_push": "2026-11-22T18:09:36Z",
+   "kosten": [],
+   "warum": "Zeigt den Akkustand von Maus, Tastatur und Headset direkt in der Windows-Taskleiste, praktisch im Büroalltag.",
+   "zielgruppe": "betriebe",
+   "quelle": "GitHub-Suche „created:>2026-11-05 stars:>200“",
+   "gefunden_am": "2026-12-05"
+  },
+  {
+   "slug": "gary23w/f-ck_data_brokers",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "beschreibung": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "lizenz": "MIT",
+   "sterne": 4633,
+   "sterne_text": "rund 4.600 (Stand 05.12.2026)",
+   "letzter_push": "2026-12-05T12:37:30Z",
+   "kosten": [
+    "subscription"
+   ],
+   "warum": "Schickt automatisch Löschanfragen an Datenhändler, damit Selbstständige ihre eigenen Daten aus dem Netz bekommen.",
+   "zielgruppe": "selbststaendige",
+   "quelle": "GitHub-Suche „created:>2026-11-05 stars:>200“",
+   "gefunden_am": "2026-12-05"
   },
   {
    "slug": "XinaTian/MROffice",
@@ -41,48 +169,6 @@
    "gefunden_am": "2026-11-28"
   },
   {
-   "slug": "storytold/pdfcraft",
-   "url": "https://github.com/storytold/pdfcraft",
-   "beschreibung": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
-   "lizenz": "Apache-2.0",
-   "sterne": 21995,
-   "sterne_text": "rund 22.000 (Stand 28.11.2026)",
-   "letzter_push": "2026-11-27T22:30:27Z",
-   "kosten": [],
-   "warum": "Freier PDF-Reader und -Editor, nützlich für Rechnungen und Verträge im Büroalltag.",
-   "zielgruppe": "selbststaendige",
-   "quelle": "GitHub-Suche „created:>2026-08-30 stars:>1000“",
-   "gefunden_am": "2026-11-28"
-  },
-  {
-   "slug": "robbietilton/Compositor",
-   "url": "https://github.com/robbietilton/Compositor",
-   "beschreibung": "The Photoshop alternative for Mac",
-   "lizenz": "MIT",
-   "sterne": 18913,
-   "sterne_text": "rund 19.000 (Stand 28.11.2026)",
-   "letzter_push": "2026-11-28T07:31:19Z",
-   "kosten": [],
-   "warum": "Kostenlose Photoshop-Alternative für den Mac, spart Designern die teure Adobe-Lizenz.",
-   "zielgruppe": "designer",
-   "quelle": "GitHub-Suche „created:>2026-08-30 stars:>1000“",
-   "gefunden_am": "2026-11-28"
-  },
-  {
-   "slug": "storytold/photocraft",
-   "url": "https://github.com/storytold/photocraft",
-   "beschreibung": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-   "lizenz": "Apache-2.0",
-   "sterne": 81937,
-   "sterne_text": "rund 82.000 (Stand 28.11.2026)",
-   "letzter_push": "2026-11-28T12:28:06Z",
-   "kosten": [],
-   "warum": "Open-Source-Bildbearbeitung von Grund auf, eine freie Alternative für Fotoretusche ohne Abo.",
-   "zielgruppe": "designer",
-   "quelle": "GitHub-Suche „created:>2026-08-30 stars:>1000“",
-   "gefunden_am": "2026-11-28"
-  },
-  {
    "slug": "storytold/lightcraft",
    "url": "https://github.com/storytold/lightcraft",
    "beschreibung": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
@@ -93,62 +179,6 @@
    "kosten": [],
    "warum": "Nicht-destruktive RAW-Fotobearbeitung, nützlich für alle, die eigene Produktfotos selbst bearbeiten.",
    "zielgruppe": "selbststaendige",
-   "quelle": "GitHub-Suche „created:>2026-08-30 stars:>1000“",
-   "gefunden_am": "2026-11-28"
-  },
-  {
-   "slug": "storytold/filmcraft",
-   "url": "https://github.com/storytold/filmcraft",
-   "beschreibung": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
-   "lizenz": "Apache-2.0",
-   "sterne": 19151,
-   "sterne_text": "rund 19.000 (Stand 28.11.2026)",
-   "letzter_push": "2026-11-28T05:26:46Z",
-   "kosten": [],
-   "warum": "Freier Videoschnitt für Social-Media-Clips, praktisch für Betriebe, die eigene Reels oder Werbevideos schneiden.",
-   "zielgruppe": "betriebe",
-   "quelle": "GitHub-Suche „created:>2026-08-30 stars:>1000“",
-   "gefunden_am": "2026-11-28"
-  },
-  {
-   "slug": "storytold/wordcraft",
-   "url": "https://github.com/storytold/wordcraft",
-   "beschreibung": "WordCraft: an open-source, clean-room word processor in pure Rust",
-   "lizenz": "Apache-2.0",
-   "sterne": 18697,
-   "sterne_text": "rund 19.000 (Stand 28.11.2026)",
-   "letzter_push": "2026-11-28T12:35:47Z",
-   "kosten": [],
-   "warum": "Kostenloser Textverarbeitungs-Ersatz, hilfreich für Angebote und Briefe ohne Word-Abo.",
-   "zielgruppe": "betriebe",
-   "quelle": "GitHub-Suche „created:>2026-08-30 stars:>1000“",
-   "gefunden_am": "2026-11-28"
-  },
-  {
-   "slug": "storytold/vectorcraft",
-   "url": "https://github.com/storytold/vectorcraft",
-   "beschreibung": "VectorCraft: An open-source vector art tool written from scratch in pure Rust",
-   "lizenz": "Apache-2.0",
-   "sterne": 12163,
-   "sterne_text": "rund 12.000 (Stand 28.11.2026)",
-   "letzter_push": "2026-11-28T11:14:42Z",
-   "kosten": [],
-   "warum": "Freies Vektorzeichenprogramm für Logos und Icons, eine Alternative zu Illustrator für Designer.",
-   "zielgruppe": "designer",
-   "quelle": "GitHub-Suche „created:>2026-08-30 stars:>1000“",
-   "gefunden_am": "2026-11-28"
-  },
-  {
-   "slug": "Niko1221/Strata",
-   "url": "https://github.com/Niko1221/Strata",
-   "beschreibung": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
-   "lizenz": "MIT",
-   "sterne": 48855,
-   "sterne_text": "rund 49.000 (Stand 28.11.2026)",
-   "letzter_push": "2026-11-27T18:25:41Z",
-   "kosten": [],
-   "warum": "KI-Modell lokal auf dem eigenen Rechner laufen lassen, ohne Cloud-Abo, Ein-Klick-Installation für Windows und Linux.",
-   "zielgruppe": "webleute",
    "quelle": "GitHub-Suche „created:>2026-08-30 stars:>1000“",
    "gefunden_am": "2026-11-28"
   },
@@ -164,20 +194,6 @@
    "warum": "Wer öfter große Dateien herunterlädt, etwa Bildmaterial oder Software-Updates, bekommt einen schnellen, kostenlosen Download-Manager für Windows, Mac und Linux.",
    "zielgruppe": "selbststaendige",
    "quelle": "GitHub-Suche „created:>2026-10-22 stars:>200“",
-   "gefunden_am": "2026-11-21"
-  },
-  {
-   "slug": "krisgfx9/Wireless-Device-Battery-Monitor",
-   "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
-   "beschreibung": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
-   "lizenz": "GPL-3.0",
-   "sterne": 5593,
-   "sterne_text": "rund 5.600 (Stand 21.11.2026)",
-   "letzter_push": "2026-11-20T13:36:43Z",
-   "kosten": [],
-   "warum": "Im Büroalltag sieht man auf einen Blick in der Windows-Taskleiste, wann Maus, Tastatur oder Headset wieder aufgeladen werden müssen.",
-   "zielgruppe": "betriebe",
-   "quelle": "GitHub-Suche „created:>2026-11-14 stars:>50“",
    "gefunden_am": "2026-11-21"
   },
   {
@@ -275,36 +291,68 @@
  ],
  "themen": [
   {
-   "thema": "Neues KI-Sprachmodell GLM-5.4 vorgestellt",
-   "quelle": "https://z.ai/blog/glm-5.4",
-   "hn": "https://news.ycombinator.com/item?id=50609685",
-   "datum": "2026-11-23",
-   "motiv_idee": "Cinematic 3D render of a glowing orange infinite loop shaped like a gear floating in dark empty space, rim light, no text",
+   "thema": "Post-Quantum-Kryptografie wird zur Pflicht",
+   "quelle": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "hn": "https://news.ycombinator.com/item?id=50730738",
+   "datum": "2026-12-02",
+   "motiv_idee": "Cinematic 3D render of a glowing crystalline lock dissolving into binary code fragments, dark background, orange rim light, futuristic security concept, no text, no people",
    "familie": "nacht"
   },
   {
-   "thema": "Riemann-Hypothese maschinell geprüft",
-   "quelle": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-   "hn": "https://news.ycombinator.com/item?id=50589618",
-   "datum": "2026-11-21",
-   "motiv_idee": "Cinematic 3D render of glowing orange abstract mathematical spiral lines floating in black void, soft rim light, no text",
-   "familie": "nacht"
-  },
-  {
-   "thema": "KI macht Selbst-Hosting wieder beliebt",
-   "quelle": "https://janlukas.blog/posts/ai-self-hosting",
-   "hn": "https://news.ycombinator.com/item?id=50660180",
-   "datum": "2026-11-26",
-   "motiv_idee": "Cinematic 3D render of a small glowing orange server box sitting on a desk at night, warm rim light, dark room, no text",
-   "familie": "nacht"
-  },
-  {
-   "thema": "Sammlung besonderer Knopf-Klickgeräusche",
-   "quelle": "https://buttons.joshwcomeau.com/",
-   "hn": "https://news.ycombinator.com/item?id=50638032",
-   "datum": "2026-11-25",
-   "motiv_idee": "Bright surreal studio photograph of oversized vintage push buttons arranged like piano keys in orange and white tones, vivid orange background, no text",
+   "thema": "Amazon bringt offenes KI-Modell Ergo",
+   "quelle": "https://www.aboutamazon.com/amazon-ergo",
+   "hn": "https://news.ycombinator.com/item?id=50718402",
+   "datum": "2026-12-01",
+   "motiv_idee": "Bright surreal studio photograph of a wise owl perched on an orange branch against a plain white studio background, symbolizing a fast efficient new AI release, no text, no people",
    "familie": "tag"
+  },
+  {
+   "thema": "Neues offenes KI-Modell Qwen4-35B-A3B",
+   "quelle": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "hn": "https://news.ycombinator.com/item?id=50755448",
+   "datum": "2026-12-04",
+   "motiv_idee": "Voxel-style glowing brain made of orange light particles floating above a dark circuit board, futuristic tech aesthetic, no text, no people",
+   "familie": "nacht"
+  },
+  {
+   "thema": "Europäisches offenes KI-Modell Prelude 9B",
+   "quelle": "https://openeurollm.eu/blog/prelude-announcement",
+   "hn": "https://news.ycombinator.com/item?id=50749376",
+   "datum": "2026-12-03",
+   "motiv_idee": "Bright surreal studio photograph of an alert fox sitting on vivid orange ground against a plain white wall, symbolizing an agile new AI model, no text, no people, no flags",
+   "familie": "tag"
+  },
+  {
+   "thema": "Advent of Code als Programmier-Adventskalender",
+   "quelle": "https://adventofcode.com/2026",
+   "hn": "https://news.ycombinator.com/item?id=50714945",
+   "datum": "2026-12-01",
+   "motiv_idee": "Pixel art retro video game scene of a glowing advent calendar built from binary code tiles, dark background with warm orange pixel glow, no text, no people",
+   "familie": "nacht"
+  },
+  {
+   "thema": "Streit um angeblich gedrosselte KI-Modelle",
+   "quelle": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+   "hn": "https://news.ycombinator.com/item?id=50698797",
+   "datum": "2026-11-30",
+   "motiv_idee": "Bright surreal studio photograph of a stubborn cartoon-style mule planting its hooves and refusing to move, vivid orange background, no text, no people",
+   "familie": "tag"
+  },
+  {
+   "thema": "Debatte um die Cryptopocalypse der Verschlüsselung",
+   "quelle": "https://www.argmin.net/p/cryptopocalypse",
+   "hn": "https://news.ycombinator.com/item?id=50716305",
+   "datum": "2026-12-01",
+   "motiv_idee": "Cinematic 3D render of a massive stone vault door cracking apart with glowing orange light leaking through the cracks, dark dramatic atmosphere, no text, no people",
+   "familie": "nacht"
+  },
+  {
+   "thema": "Offener Grafiktreiber für Nvidia-Chips",
+   "quelle": "https://github.com/QuixiAI/nvdriver",
+   "hn": "https://news.ycombinator.com/item?id=50698903",
+   "datum": "2026-11-30",
+   "motiv_idee": "Macro cinematic 3D render of a computer chip with glowing orange circuit traces pulsing like veins, dark background, futuristic hardware aesthetic, no text, no people",
+   "familie": "nacht"
   }
  ]
 }
