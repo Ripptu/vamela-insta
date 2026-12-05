@@ -5679,6 +5679,58 @@
         "story_zernio_id": "6b13fd0391b450efe840a385",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-12-05T12:01:09.901Z",
+      "slot": "mittag",
+      "format": "tools",
+      "hook_stil": "liste",
+      "hashtag_gruppe": "nische_en",
+      "suchbegriff": "kostenlose Software für den PC",
+      "hashtags": [
+        "#opensource",
+        "#kostenlos",
+        "#gratistools"
+      ],
+      "hook": "Vier Programme für deinen PC, eines noch in der Beta",
+      "hook_formel": "Liste mit Favorit",
+      "cover_gross": "BETA",
+      "ig_pruefung": {
+        "hook_score": 68.4,
+        "hook_urteil": "OK",
+        "hook_formel": "Liste mit Favorit",
+        "warnungen": [
+          "AUFFORDERUNG: keine: Schlussfrage, Folgen-Satz und höchstens eine Handlung (Speichern, Teilen, Kommentieren oder „Link in der Bio“)",
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": null,
+      "repos": [
+        "storytold/pdfcraft",
+        "jub0t/Concat",
+        "firecrawl/anydoc",
+        "ARahim3/DigUp"
+      ],
+      "hero": "h06.jpg",
+      "folien": 6,
+      "musik": {
+        "id": "7419057244127397904",
+        "name": "TURAJE (RWANDA SHIMA IMANA) – Ben & Chance",
+        "rang": 44,
+        "genres": [
+          "POP"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b13fdc83a638b66430ead5c",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-07T12:15",
+      "instagram": {
+        "zernio_id": "6b13fdd189c8b5f6d614934e",
+        "story_zernio_id": "6b13fdd43a638b66430eade1",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -5785,7 +5837,8 @@
     "h02.jpg",
     "h03.jpg",
     "h04.jpg",
-    "h05.jpg"
+    "h05.jpg",
+    "h06.jpg"
   ],
   "follower": [
     {
