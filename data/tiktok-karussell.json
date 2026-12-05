@@ -5488,6 +5488,52 @@
         "story_zernio_id": "6b123f41c46dbb1eeb1023ac",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-12-05T11:44:33.877Z",
+      "slot": "morgen",
+      "format": "fehler",
+      "hook_stil": "liste",
+      "hashtag_gruppe": "nische_de",
+      "suchbegriff": "Design Fehler vermeiden",
+      "hashtags": [
+        "#kleinunternehmen",
+        "#webdesign",
+        "#marketingtipps"
+      ],
+      "hook": "5 Design-Fehler, die unprofessionell wirken",
+      "hook_formel": null,
+      "cover_gross": "STOPP",
+      "ig_pruefung": {
+        "hook_score": 60.8,
+        "hook_urteil": "OK",
+        "hook_formel": "Liste mit Favorit",
+        "warnungen": [
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": "5 Design-Fehler, die Kunden abschrecken",
+      "repos": [],
+      "hero": "h02.jpg",
+      "folien": 7,
+      "musik": {
+        "id": "7429356030109239313",
+        "name": "All Yours - Instrumental – Tyler Herwig",
+        "rang": 36,
+        "genres": [
+          "POP"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b13fa206e301d00799bd6ba",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-06T07:30",
+      "instagram": {
+        "zernio_id": "6b13fa2aee052144253add1f",
+        "story_zernio_id": "6b13fa2cee052144253add2c",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -5590,7 +5636,8 @@
     "b06.jpg",
     "b07.jpg",
     "b08.jpg",
-    "h01.jpg"
+    "h01.jpg",
+    "h02.jpg"
   ],
   "follower": [
     {
