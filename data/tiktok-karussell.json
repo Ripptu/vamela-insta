@@ -5534,6 +5534,58 @@
         "story_zernio_id": "6b13fa2cee052144253add2c",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-12-05T11:49:04.031Z",
+      "slot": "mittag",
+      "format": "tools",
+      "hook_stil": "frage",
+      "hashtag_gruppe": "nische_de",
+      "suchbegriff": "teure Programme ersetzen",
+      "hashtags": [
+        "#kleinunternehmen",
+        "#gratistools",
+        "#opensource"
+      ],
+      "hook": "Warum kostet dein Tabellenprogramm jeden Monat? Es muss nicht.",
+      "hook_formel": "Die Frage im Wortlaut",
+      "cover_gross": "GRATIS",
+      "ig_pruefung": {
+        "hook_score": 83.2,
+        "hook_urteil": "STARK",
+        "hook_formel": "Die Frage im Wortlaut",
+        "warnungen": [
+          "AUFFORDERUNG: keine: Schlussfrage, Folgen-Satz und höchstens eine Handlung (Speichern, Teilen, Kommentieren oder „Link in der Bio“)",
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": null,
+      "repos": [
+        "KnifeLemon/Filee",
+        "robbietilton/Compositor",
+        "storytold/gridcraft",
+        "storytold/designcraft"
+      ],
+      "hero": "h03.jpg",
+      "folien": 6,
+      "musik": {
+        "id": "7317949181229746178",
+        "name": "Tense – DI(VERSI)ON",
+        "rang": 46,
+        "genres": [
+          "POP"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b13fac741a6563b27e07a00",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-06T12:15",
+      "instagram": {
+        "zernio_id": "6b13fad2cbfde5d6eedfbdbe",
+        "story_zernio_id": "6b13fad4e1895fc698362b58",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -5637,7 +5689,8 @@
     "b07.jpg",
     "b08.jpg",
     "h01.jpg",
-    "h02.jpg"
+    "h02.jpg",
+    "h03.jpg"
   ],
   "follower": [
     {
