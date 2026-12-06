@@ -5781,6 +5781,52 @@
         "story_zernio_id": "6b13fdd43a638b66430eade1",
         "status": "scheduled"
       }
+    },
+    {
+      "am": "2026-12-06T11:42:02.037Z",
+      "slot": "nachmittag",
+      "format": "schritte",
+      "hook_stil": "kontrast",
+      "hashtag_gruppe": "nische_en",
+      "suchbegriff": "Google Bewertungen sammeln",
+      "hashtags": [
+        "#smallbusiness",
+        "#googlebewertungen",
+        "#googleunternehmensprofil"
+      ],
+      "hook": "Ein Gratis-Werkzeug macht aus deinem Bewertungslink einen Aufsteller",
+      "hook_formel": "Der Ersatz",
+      "cover_gross": "KOSTENLOS",
+      "ig_pruefung": {
+        "hook_score": 82,
+        "hook_urteil": "STARK",
+        "hook_formel": null,
+        "warnungen": [
+          "AUFBAU: „Zum Mitnehmen:“ mit einem Handgriff für heute fehlt; Folgen-Satz „Folge @vamela.de für …“ fehlt; der letzte Satz ist keine Frage an die Lesenden („Titelbild KI"
+        ]
+      },
+      "thema": "Google-Bewertungen sammeln in 5 Schritten",
+      "repos": [],
+      "hero": "h07.jpg",
+      "folien": 7,
+      "musik": {
+        "id": "7646775660023974664",
+        "name": "FREAKED OUT – Fat Papi & prodshushy",
+        "rang": 60,
+        "genres": [
+          "HIP_HOP/RAP"
+        ]
+      },
+      "modus": "zernio",
+      "status": "pending",
+      "zernio_id": "6b154b8cc1143c13a44046b2",
+      "sichtbarkeit": "PUBLIC_TO_EVERYONE",
+      "geplant_fuer": "2026-12-07T15:45",
+      "instagram": {
+        "zernio_id": "6b154b95d2b494c9259b3967",
+        "story_zernio_id": "6b154b99c1143c13a44046f7",
+        "status": "scheduled"
+      }
     }
   ],
   "heros": [
@@ -5888,7 +5934,8 @@
     "h03.jpg",
     "h04.jpg",
     "h05.jpg",
-    "h06.jpg"
+    "h06.jpg",
+    "h07.jpg"
   ],
   "follower": [
     {
