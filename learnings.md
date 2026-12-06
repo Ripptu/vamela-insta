@@ -48,3 +48,8 @@ Was getestet wurde, was herauskam und was sich dadurch geändert hat. Jeder Eint
 - Beobachtung: 75 gemessene Posts, Wachstumswert im Schnitt 0.44 je 100 Aufrufe; Follower 1611.
 - Entscheidung: format tools: 0.50 → 0.53 (27 Posts, Wert 0.77); format schritte: 0.14 → 0.11 (23 Posts, Wert 0.03); hook_stil fehler: 0.08 → 0.06 (6 Posts, Wert 0.00); hook_stil provokation: 0.23 → 0.26 (9 Posts, Wert 0.99); hook_stil kontrast: 0.30 → 0.28 (17 Posts, Wert 0.69); hook_stil mythos: 0.09 → 0.10 (8 Posts, Wert 0.36); hook_stil frage: 0.10 → 0.09 (11 Posts, Wert 0.22); hook_stil liste: 0.14 → 0.13 (11 Posts, Wert 0.29); hook_stil vorher-nachher: 0.06 → 0.07 (6 Posts, Wert 0.25); hashtag_gruppe nische_de: 0.36 → 0.35 (29 Posts, Wert 0.43); hashtag_gruppe nische_en: 0.41 → 0.40 (22 Posts, Wert 0.52); hashtag_gruppe lernen: 0.23 → 0.25 (23 Posts, Wert 0.40).
 - Nächster Test: aktive Slots 07:30, 12:15, 15:45.
+
+### TikTok-Karussells, Wochenauswertung 2026-12-06
+- Beobachtung: 96 gemessene Posts, Wachstumswert im Schnitt 0.44 je 100 Aufrufe; Follower 1611.
+- Entscheidung: format schritte: 0.11 → 0.12 (30 Posts, Wert 0.20); format fehler: 0.36 → 0.35 (33 Posts, Wert 0.41); hook_stil fehler: 0.06 → 0.04 (6 Posts, Wert 0.00); hook_stil kontrast: 0.28 → 0.26 (21 Posts, Wert 0.54); hook_stil mythos: 0.10 → 0.15 (11 Posts, Wert 0.74); hook_stil liste: 0.13 → 0.12 (15 Posts, Wert 0.28); hook_stil vorher-nachher: 0.07 → 0.07 (6 Posts, Wert 0.24); hashtag_gruppe nische_de: 0.35 → 0.33 (37 Posts, Wert 0.36); hashtag_gruppe nische_en: 0.40 → 0.38 (30 Posts, Wert 0.44); hashtag_gruppe lernen: 0.25 → 0.29 (28 Posts, Wert 0.54).
+- Nächster Test: aktive Slots 07:30, 12:15, 15:45.
