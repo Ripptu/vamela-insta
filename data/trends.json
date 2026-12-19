@@ -1,11 +1,11 @@
 {
  "hinweis": "Von automatik/trends.mjs (wöchentlich). Repos sind live geprüft (Lizenz, Pflege, Sterne mit Stand); vor dem Schreiben und vor dem Veröffentlichen prüft der Code erneut. Themen sind nur Bildmotiv-Ideen, nie Fakten im Beitragstext.",
- "stand": "2026-12-12",
- "erzeugt": "2026-12-12T19:38:38.056Z",
+ "stand": "2026-12-19",
+ "erzeugt": "2026-12-19T10:01:28.396Z",
  "quellen": [
-  "GitHub-Suche „created:>2026-12-05 stars:>50“",
-  "GitHub-Suche „created:>2026-11-12 stars:>200“",
-  "GitHub-Suche „created:>2026-09-13 stars:>1000“",
+  "GitHub-Suche „created:>2026-12-12 stars:>50“",
+  "GitHub-Suche „created:>2026-11-19 stars:>200“",
+  "GitHub-Suche „created:>2026-09-20 stars:>1000“",
   "Hacker News (hn.algolia.com), letzte 7 Tage, mehr als 200 Punkte"
  ],
  "repos": [
@@ -14,56 +14,98 @@
    "url": "https://github.com/KnifeLemon/Filee",
    "beschreibung": "Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..",
    "lizenz": "MIT",
-   "sterne": 35736,
-   "sterne_text": "rund 36.000 (Stand 12.12.2026)",
-   "letzter_push": "2026-12-11T12:21:45Z",
+   "sterne": 37558,
+   "sterne_text": "rund 38.000 (Stand 19.12.2026)",
+   "letzter_push": "2026-12-18T16:14:58Z",
    "kosten": [],
-   "warum": "Betriebe und Selbstständige wandeln Bilder, PDF, Word, Excel und Videos per Drag-and-drop offline um, ohne Upload und ohne Office.",
+   "warum": "Wer Bilder, PDFs oder Word-Dateien umwandeln muss, zieht sie per Drag & Drop ins Fenster und braucht dafür weder Upload noch Office.",
    "zielgruppe": "selbststaendige",
-   "quelle": "GitHub-Suche „created:>2026-09-13 stars:>1000“",
-   "gefunden_am": "2026-12-12"
+   "quelle": "GitHub-Suche „created:>2026-09-20 stars:>1000“",
+   "gefunden_am": "2026-12-19"
   },
   {
    "slug": "storytold/photocraft",
    "url": "https://github.com/storytold/photocraft",
    "beschreibung": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
    "lizenz": "Apache-2.0",
-   "sterne": 84262,
-   "sterne_text": "rund 84.000 (Stand 12.12.2026)",
-   "letzter_push": "2026-12-12T19:26:41Z",
+   "sterne": 85127,
+   "sterne_text": "rund 85.000 (Stand 19.12.2026)",
+   "letzter_push": "2026-12-19T09:55:36Z",
    "kosten": [],
-   "warum": "Selbstständige und Designer bearbeiten Fotos für Website und Instagram in einem kostenlosen Foto-Editor auf dem eigenen Rechner.",
-   "zielgruppe": "designer",
-   "quelle": "GitHub-Suche „created:>2026-09-13 stars:>1000“",
-   "gefunden_am": "2026-12-12"
+   "warum": "Wer Fotos für Website und Social Media bearbeiten will, bekommt einen kostenlosen Foto-Editor zum Installieren.",
+   "zielgruppe": "betriebe",
+   "quelle": "GitHub-Suche „created:>2026-09-20 stars:>1000“",
+   "gefunden_am": "2026-12-19"
   },
   {
    "slug": "storytold/pdfcraft",
    "url": "https://github.com/storytold/pdfcraft",
    "beschreibung": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
    "lizenz": "Apache-2.0",
-   "sterne": 23000,
-   "sterne_text": "rund 23.000 (Stand 12.12.2026)",
-   "letzter_push": "2026-12-12T18:25:23Z",
+   "sterne": 23941,
+   "sterne_text": "rund 24.000 (Stand 19.12.2026)",
+   "letzter_push": "2026-12-19T09:46:33Z",
    "kosten": [],
-   "warum": "Betriebe lesen und bearbeiten PDFs wie Angebote und Formulare mit einem freien Programm statt mit einem Abo.",
+   "warum": "Betriebe können PDFs wie Angebote und Speisekarten kostenlos lesen und bearbeiten, ohne ein Abo.",
    "zielgruppe": "betriebe",
-   "quelle": "GitHub-Suche „created:>2026-09-13 stars:>1000“",
-   "gefunden_am": "2026-12-12"
+   "quelle": "GitHub-Suche „created:>2026-09-20 stars:>1000“",
+   "gefunden_am": "2026-12-19"
   },
   {
    "slug": "storytold/lightcraft",
    "url": "https://github.com/storytold/lightcraft",
    "beschreibung": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
    "lizenz": "Apache-2.0",
-   "sterne": 16936,
-   "sterne_text": "rund 17.000 (Stand 12.12.2026)",
-   "letzter_push": "2026-12-12T18:34:38Z",
+   "sterne": 17093,
+   "sterne_text": "rund 17.000 (Stand 19.12.2026)",
+   "letzter_push": "2026-12-19T09:57:45Z",
    "kosten": [],
-   "warum": "Fotografierende und Designer entwickeln RAW-Fotos zerstörungsfrei in einem freien Editor.",
+   "warum": "Wer RAW-Fotos aus der Kamera entwickelt, hat damit einen kostenlosen Editor, der das Original unangetastet lässt.",
    "zielgruppe": "designer",
-   "quelle": "GitHub-Suche „created:>2026-09-13 stars:>1000“",
-   "gefunden_am": "2026-12-12"
+   "quelle": "GitHub-Suche „created:>2026-09-20 stars:>1000“",
+   "gefunden_am": "2026-12-19"
+  },
+  {
+   "slug": "storytold/filmcraft",
+   "url": "https://github.com/storytold/filmcraft",
+   "beschreibung": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
+   "lizenz": "Apache-2.0",
+   "sterne": 20094,
+   "sterne_text": "rund 20.000 (Stand 19.12.2026)",
+   "letzter_push": "2026-12-19T07:56:38Z",
+   "kosten": [],
+   "warum": "Wer kurze Videos für Reels oder die eigene Website schneidet, bekommt einen kostenlosen Videoeditor.",
+   "zielgruppe": "selbststaendige",
+   "quelle": "GitHub-Suche „created:>2026-09-20 stars:>1000“",
+   "gefunden_am": "2026-12-19"
+  },
+  {
+   "slug": "storytold/wordcraft",
+   "url": "https://github.com/storytold/wordcraft",
+   "beschreibung": "WordCraft: an open-source, clean-room word processor in pure Rust",
+   "lizenz": "Apache-2.0",
+   "sterne": 19477,
+   "sterne_text": "rund 19.000 (Stand 19.12.2026)",
+   "letzter_push": "2026-12-19T09:53:46Z",
+   "kosten": [],
+   "warum": "Selbstständige können Briefe und Angebote in einer kostenlosen Textverarbeitung schreiben.",
+   "zielgruppe": "selbststaendige",
+   "quelle": "GitHub-Suche „created:>2026-09-20 stars:>1000“",
+   "gefunden_am": "2026-12-19"
+  },
+  {
+   "slug": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "beschreibung": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "lizenz": "MIT",
+   "sterne": 66087,
+   "sterne_text": "rund 66.000 (Stand 19.12.2026)",
+   "letzter_push": "2026-12-18T06:34:08Z",
+   "kosten": [],
+   "warum": "Wer KI auf dem eigenen Rechner ausprobieren will, kann sie per Installer ohne Cloud-Konto laufen lassen.",
+   "zielgruppe": "selbststaendige",
+   "quelle": "GitHub-Suche „created:>2026-09-20 stars:>1000“",
+   "gefunden_am": "2026-12-19"
   },
   {
    "slug": "storytold/vectorcraft",
@@ -80,34 +122,6 @@
    "gefunden_am": "2026-12-12"
   },
   {
-   "slug": "storytold/filmcraft",
-   "url": "https://github.com/storytold/filmcraft",
-   "beschreibung": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
-   "lizenz": "Apache-2.0",
-   "sterne": 19822,
-   "sterne_text": "rund 20.000 (Stand 12.12.2026)",
-   "letzter_push": "2026-12-12T18:32:57Z",
-   "kosten": [],
-   "warum": "Selbstständige schneiden Reels und Firmenvideos in einem freien Videoschnitt-Programm.",
-   "zielgruppe": "selbststaendige",
-   "quelle": "GitHub-Suche „created:>2026-09-13 stars:>1000“",
-   "gefunden_am": "2026-12-12"
-  },
-  {
-   "slug": "storytold/wordcraft",
-   "url": "https://github.com/storytold/wordcraft",
-   "beschreibung": "WordCraft: an open-source, clean-room word processor in pure Rust",
-   "lizenz": "Apache-2.0",
-   "sterne": 19245,
-   "sterne_text": "rund 19.000 (Stand 12.12.2026)",
-   "letzter_push": "2026-12-12T17:41:03Z",
-   "kosten": [],
-   "warum": "Betriebe schreiben Briefe und Angebote in einem freien Textverarbeitungsprogramm.",
-   "zielgruppe": "betriebe",
-   "quelle": "GitHub-Suche „created:>2026-09-13 stars:>1000“",
-   "gefunden_am": "2026-12-12"
-  },
-  {
    "slug": "robbietilton/Compositor",
    "url": "https://github.com/robbietilton/Compositor",
    "beschreibung": "The Photoshop alternative for Mac",
@@ -118,20 +132,6 @@
    "kosten": [],
    "warum": "Designer mit Mac finden hier eine Photoshop-Alternative für die Bildbearbeitung.",
    "zielgruppe": "designer",
-   "quelle": "GitHub-Suche „created:>2026-09-13 stars:>1000“",
-   "gefunden_am": "2026-12-12"
-  },
-  {
-   "slug": "Niko1221/Strata",
-   "url": "https://github.com/Niko1221/Strata",
-   "beschreibung": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-   "lizenz": "MIT",
-   "sterne": 61410,
-   "sterne_text": "rund 61.000 (Stand 12.12.2026)",
-   "letzter_push": "2026-12-12T19:06:05Z",
-   "kosten": [],
-   "warum": "Selbstständige und Webleute lassen große KI-Modelle per Ein-Klick-Installation lokal auf dem eigenen Rechner laufen.",
-   "zielgruppe": "webleute",
    "quelle": "GitHub-Suche „created:>2026-09-13 stars:>1000“",
    "gefunden_am": "2026-12-12"
   },
@@ -255,117 +255,71 @@
    "zielgruppe": "webleute",
    "quelle": "GitHub-Suche „created:>2026-08-02 stars:>1000“",
    "gefunden_am": "2026-10-31"
-  },
-  {
-   "slug": "genspark-ai/genoffice",
-   "url": "https://github.com/genspark-ai/genoffice",
-   "beschreibung": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
-   "lizenz": "Apache-2.0",
-   "sterne": 9870,
-   "sterne_text": "rund 9.900 (Stand 17.10.2026)",
-   "letzter_push": "2026-10-17T04:02:54Z",
-   "kosten": [
-    "pricing"
-   ],
-   "warum": "Kleine Betriebe bekommen eine komplette, kostenlose Büro-Suite mit Dokumenten, Tabellen, Folien und PDF-Werkzeug ohne Abo.",
-   "zielgruppe": "betriebe",
-   "quelle": "GitHub-Suche „created:>2026-07-19 stars:>1000“",
-   "gefunden_am": "2026-10-17"
-  },
-  {
-   "slug": "storytold/designcraft",
-   "url": "https://github.com/storytold/designcraft",
-   "beschreibung": "DesignCraft: An open-source page and layout design editor written by scratch in pure Rust",
-   "lizenz": "Apache-2.0",
-   "sterne": 4252,
-   "sterne_text": "rund 4.300 (Stand 17.10.2026)",
-   "letzter_push": "2026-10-17T04:01:05Z",
-   "kosten": [
-    "subscription"
-   ],
-   "warum": "Designer gestalten Flyer, Broschüren und Layouts mit einem kostenlosen InDesign-Ersatz.",
-   "zielgruppe": "designer",
-   "quelle": "GitHub-Suche „created:>2026-09-17 stars:>200“",
-   "gefunden_am": "2026-10-17"
-  },
-  {
-   "slug": "ARahim3/DigUp",
-   "url": "https://github.com/ARahim3/DigUp",
-   "beschreibung": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
-   "lizenz": "MIT",
-   "sterne": 4389,
-   "sterne_text": "rund 4.400 (Stand 17.10.2026)",
-   "letzter_push": "2026-10-14T18:25:46Z",
-   "kosten": [],
-   "warum": "Selbstständige finden alte Rechnungen, Fotos und Dokumente auf dem eigenen Rechner per Stichwortsuche, ganz ohne Cloud.",
-   "zielgruppe": "selbststaendige",
-   "quelle": "GitHub-Suche „created:>2026-09-17 stars:>200“",
-   "gefunden_am": "2026-10-17"
   }
  ],
  "themen": [
   {
-   "thema": "GPT-6.3 Astra von OpenAI",
-   "quelle": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "hn": "https://news.ycombinator.com/item?id=50857431",
-   "datum": "2026-12-11",
-   "motiv_idee": "A glowing orange crystal star floating above a dark circuit-board landscape, cinematic rim light, sparks drifting upward",
+   "thema": "DeepSeek-Update Flash",
+   "quelle": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "hn": "https://news.ycombinator.com/item?id=50889013",
+   "datum": "2026-12-14",
+   "motiv_idee": "A glowing orange lightning bolt-shaped crystal floating above a dark circuit board, cinematic 3D render, sparks of ember, deep black background",
    "familie": "nacht"
   },
   {
-   "thema": "Nano Banana 3 von Google",
-   "quelle": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "hn": "https://news.ycombinator.com/item?id=50810966",
-   "datum": "2026-12-08",
-   "motiv_idee": "A single glossy yellow banana-shaped object on a vivid orange studio background, soft shadow, playful surreal product photo",
+   "thema": "OpenAI Skydive",
+   "quelle": "https://openai.com/index/meet-skydive/",
+   "hn": "https://news.ycombinator.com/item?id=50895017",
+   "datum": "2026-12-14",
+   "motiv_idee": "A small glowing orange parachute descending over a dark futuristic desktop landscape made of glass screens, cinematic 3D render, orange rim light",
+   "familie": "nacht"
+  },
+  {
+   "thema": "Mistral 5 Nano und Flash",
+   "quelle": "https://mistral.ai/news/mistral-5/",
+   "hn": "https://news.ycombinator.com/item?id=50940325",
+   "datum": "2026-12-17",
+   "motiv_idee": "A tiny glowing orange microchip sitting in the center of a large dark server hall, tilt-shift look, orange rim light, pitch black background",
+   "familie": "nacht"
+  },
+  {
+   "thema": "GPT-6.3 Astra: Video und 3D-Modelle",
+   "quelle": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "hn": "https://news.ycombinator.com/item?id=50899404",
+   "datum": "2026-12-15",
+   "motiv_idee": "A low-poly glowing orange wireframe cube unfolding into a film strip in a dark studio, cinematic 3D render, ember particles",
+   "familie": "nacht"
+  },
+  {
+   "thema": "openpilot 1.0",
+   "quelle": "https://blog.comma.ai/openpilot1.0/",
+   "hn": "https://news.ycombinator.com/item?id=50909348",
+   "datum": "2026-12-15",
+   "motiv_idee": "A retro game style pixel art road at night with glowing orange lane lines leading to a horizon, dark sky, synthwave feel",
+   "familie": "nacht"
+  },
+  {
+   "thema": "Goodbye Electron: native Apps",
+   "quelle": "https://opencode.ai/changelog/v2.6.0",
+   "hn": "https://news.ycombinator.com/item?id=50936753",
+   "datum": "2026-12-17",
+   "motiv_idee": "A heavy gray shipping container dissolving into light orange feathers on a bright white wall with orange floor, surreal studio photograph",
    "familie": "tag"
   },
   {
-   "thema": "Evangelion UI: futuristische Bedienoberflächen",
-   "quelle": "https://www.ff.bio/ui/evangelion",
-   "hn": "https://news.ycombinator.com/item?id=50842081",
-   "datum": "2026-12-10",
-   "motiv_idee": "Retro-futuristic holographic control panel with glowing orange grid lines in a dark control room, no text, cinematic lighting",
+   "thema": "Gemini Titanium",
+   "quelle": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "hn": "https://news.ycombinator.com/item?id=50921547",
+   "datum": "2026-12-16",
+   "motiv_idee": "A polished titanium shield with a glowing orange core floating in a dark void, cinematic 3D render, orange rim light",
    "familie": "nacht"
   },
   {
-   "thema": "Woran man KI-Oberflächen erkennt",
-   "quelle": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "hn": "https://news.ycombinator.com/item?id=50783703",
-   "datum": "2026-12-06",
-   "motiv_idee": "A cracked glossy plastic robot mask on a white wall with an orange floor, bright studio photograph, one half polished and one half rough",
-   "familie": "tag"
-  },
-  {
-   "thema": "Permanentes Archiv für offene KI-Modelle",
-   "quelle": "https://openface.co/",
-   "hn": "https://news.ycombinator.com/item?id=50850418",
-   "datum": "2026-12-11",
-   "motiv_idee": "A heavy steel vault door slightly open, warm orange light spilling out onto dark floor, glowing data cubes inside, cinematic 3D render",
-   "familie": "nacht"
-  },
-  {
-   "thema": "Neues dänisches soziales Netzwerk Theta",
-   "quelle": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
-   "hn": "https://news.ycombinator.com/item?id=50836606",
-   "datum": "2026-12-10",
-   "motiv_idee": "A flock of white paper birds taking off from an orange floor toward a bright orange wall, surreal studio photograph",
-   "familie": "tag"
-  },
-  {
-   "thema": "Attention is all you need: Aufmerksamkeit in KI",
-   "quelle": "https://nickalexander.org/attention-really-is-all-you-need.html",
-   "hn": "https://news.ycombinator.com/item?id=50843521",
-   "datum": "2026-12-10",
-   "motiv_idee": "A single glowing orange beam of light cutting through a dark field of floating translucent voxel-style cubes, cinematic 3D render",
-   "familie": "nacht"
-  },
-  {
-   "thema": "Gebühr bei GitHub Sponsors",
-   "quelle": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-   "hn": "https://news.ycombinator.com/item?id=50837118",
-   "datum": "2026-12-10",
-   "motiv_idee": "A white piggy bank with a tiny crack on an orange floor against a white wall, bright surreal studio photograph, coins spilling",
+   "thema": "Own Your Phone",
+   "quelle": "https://www.ownyourphone.org/",
+   "hn": "https://news.ycombinator.com/item?id=50925154",
+   "datum": "2026-12-16",
+   "motiv_idee": "A bright orange padlock key resting on a clean white pedestal in front of a vivid orange wall, surreal studio photograph, soft shadow",
    "familie": "tag"
   }
  ]
