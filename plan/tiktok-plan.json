@@ -32,23 +32,23 @@
   ],
   "ausbau": "Nach 14 Tagen: läuft der Median der Aufrufe je Post nicht mehr als 25 % unter dem der ersten Woche, wird ein vierter Slot eingeschaltet (höchstens max_slots).",
   "formate": {
-    "tools": 0.553,
-    "schritte": 0.131,
-    "fehler": 0.317
+    "tools": 0.559,
+    "schritte": 0.134,
+    "fehler": 0.308
   },
   "hook_stile": {
     "fehler": 0.05,
-    "provokation": 0.245,
-    "kontrast": 0.208,
-    "mythos": 0.196,
-    "frage": 0.089,
-    "liste": 0.162,
-    "vorher-nachher": 0.076
+    "provokation": 0.241,
+    "kontrast": 0.194,
+    "mythos": 0.209,
+    "frage": 0.087,
+    "liste": 0.173,
+    "vorher-nachher": 0.077
   },
   "hashtag_gruppen": {
-    "nische_de": 0.279,
-    "nische_en": 0.348,
-    "lernen": 0.374
+    "nische_de": 0.265,
+    "nische_en": 0.339,
+    "lernen": 0.397
   },
   "erkunden": 0.2,
   "video_slots": [
