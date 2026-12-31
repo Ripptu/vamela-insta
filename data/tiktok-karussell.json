@@ -5026,7 +5026,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 235,
         "likes": 1,
         "comments": 0,
@@ -5082,7 +5082,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 208,
         "likes": 3,
         "comments": 0,
@@ -5138,7 +5138,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 109,
         "likes": 0,
         "comments": 0,
@@ -5194,7 +5194,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 126,
         "likes": 0,
         "comments": 0,
@@ -5251,7 +5251,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 153,
         "likes": 0,
         "comments": 0,
@@ -5307,7 +5307,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 129,
         "likes": 0,
         "comments": 0,
@@ -5364,7 +5364,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 90,
         "likes": 0,
         "comments": 0,
@@ -5426,7 +5426,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 185,
         "likes": 1,
         "comments": 0,
@@ -5482,7 +5482,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 76,
         "likes": 0,
         "comments": 0,
@@ -5539,7 +5539,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 213,
         "likes": 1,
         "comments": 0,
@@ -5595,7 +5595,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 220,
         "likes": 1,
         "comments": 0,
@@ -5657,7 +5657,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 175,
         "likes": 0,
         "comments": 0,
@@ -5713,7 +5713,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 16,
         "likes": 0,
         "comments": 0,
@@ -5770,7 +5770,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 167,
         "likes": 0,
         "comments": 0,
@@ -5832,7 +5832,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 230,
         "likes": 1,
         "comments": 0,
@@ -5888,7 +5888,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 290,
         "likes": 1,
         "comments": 0,
@@ -5951,7 +5951,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-30",
+        "am": "2026-12-31",
         "views": 279,
         "likes": 2,
         "comments": 0,
@@ -6392,6 +6392,12 @@
     },
     {
       "am": "2026-12-30",
+      "anzahl": 1613,
+      "plus": 5,
+      "minus": 3
+    },
+    {
+      "am": "2026-12-31",
       "anzahl": 1613,
       "plus": 5,
       "minus": 3
