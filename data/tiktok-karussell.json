@@ -5251,7 +5251,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-31",
+        "am": "2027-01-01",
         "views": 153,
         "likes": 0,
         "comments": 0,
@@ -5307,7 +5307,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-31",
+        "am": "2027-01-01",
         "views": 129,
         "likes": 0,
         "comments": 0,
@@ -5364,7 +5364,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-31",
+        "am": "2027-01-01",
         "views": 90,
         "likes": 0,
         "comments": 0,
@@ -5426,7 +5426,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-31",
+        "am": "2027-01-01",
         "views": 185,
         "likes": 1,
         "comments": 0,
@@ -5482,7 +5482,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-31",
+        "am": "2027-01-01",
         "views": 76,
         "likes": 0,
         "comments": 0,
@@ -5539,7 +5539,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-31",
+        "am": "2027-01-01",
         "views": 213,
         "likes": 1,
         "comments": 0,
@@ -5595,8 +5595,8 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-31",
-        "views": 220,
+        "am": "2027-01-01",
+        "views": 221,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -5657,7 +5657,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-31",
+        "am": "2027-01-01",
         "views": 175,
         "likes": 0,
         "comments": 0,
@@ -5713,7 +5713,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-31",
+        "am": "2027-01-01",
         "views": 16,
         "likes": 0,
         "comments": 0,
@@ -5770,7 +5770,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-31",
+        "am": "2027-01-01",
         "views": 167,
         "likes": 0,
         "comments": 0,
@@ -5832,7 +5832,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-31",
+        "am": "2027-01-01",
         "views": 230,
         "likes": 1,
         "comments": 0,
@@ -5888,7 +5888,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-31",
+        "am": "2027-01-01",
         "views": 290,
         "likes": 1,
         "comments": 0,
@@ -5951,7 +5951,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2026-12-31",
+        "am": "2027-01-01",
         "views": 279,
         "likes": 2,
         "comments": 0,
@@ -6398,6 +6398,12 @@
     },
     {
       "am": "2026-12-31",
+      "anzahl": 1613,
+      "plus": 5,
+      "minus": 3
+    },
+    {
+      "am": "2027-01-01",
       "anzahl": 1613,
       "plus": 5,
       "minus": 3
