@@ -5426,7 +5426,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2027-01-01",
+        "am": "2027-01-02",
         "views": 185,
         "likes": 1,
         "comments": 0,
@@ -5482,7 +5482,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2027-01-01",
+        "am": "2027-01-02",
         "views": 76,
         "likes": 0,
         "comments": 0,
@@ -5539,7 +5539,7 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2027-01-01",
+        "am": "2027-01-02",
         "views": 213,
         "likes": 1,
         "comments": 0,
@@ -5595,8 +5595,8 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2027-01-01",
-        "views": 221,
+        "am": "2027-01-02",
+        "views": 222,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -5657,8 +5657,8 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2027-01-01",
-        "views": 175,
+        "am": "2027-01-02",
+        "views": 177,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -5713,8 +5713,8 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2027-01-01",
-        "views": 16,
+        "am": "2027-01-02",
+        "views": 18,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -5770,8 +5770,8 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2027-01-01",
-        "views": 167,
+        "am": "2027-01-02",
+        "views": 169,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -5832,8 +5832,8 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2027-01-01",
-        "views": 230,
+        "am": "2027-01-02",
+        "views": 232,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -5888,8 +5888,8 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2027-01-01",
-        "views": 290,
+        "am": "2027-01-02",
+        "views": 293,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -5951,8 +5951,8 @@
         "status": "scheduled"
       },
       "messung": {
-        "am": "2027-01-01",
-        "views": 279,
+        "am": "2027-01-02",
+        "views": 281,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -6404,6 +6404,12 @@
     },
     {
       "am": "2027-01-01",
+      "anzahl": 1613,
+      "plus": 5,
+      "minus": 3
+    },
+    {
+      "am": "2027-01-02",
       "anzahl": 1613,
       "plus": 5,
       "minus": 3
